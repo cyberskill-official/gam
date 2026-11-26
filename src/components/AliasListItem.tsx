@@ -90,7 +90,7 @@ export const AliasListItem = React.memo(({
             </td>
             <td>
                 <span
-                    className={`inline-block px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide transition-all rounded-sm border ${!isGlobal && (alias.localPath || localPath) ? 'cursor-pointer underline decoration-dotted' : ''}`}
+                    className={`inline-block px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide transition-colors rounded-sm border ${!isGlobal && (alias.localPath || localPath) ? 'cursor-pointer underline decoration-dotted' : ''}`}
                     style={{
                         backgroundColor: isGlobal ? 'var(--color-badge-global-bg)' : 'var(--color-badge-local-bg)',
                         color: isGlobal ? 'var(--color-badge-global-text)' : 'var(--color-badge-local-text)',
@@ -109,11 +109,11 @@ export const AliasListItem = React.memo(({
             </td>
             <td>
                 <div className="flex gap-1.5 items-center">
-                    <button className="bg-transparent border-none text-base cursor-pointer hover:scale-125 transition-all duration-200 p-0.5" onClick={() => onEdit(alias)} title="Edit alias" aria-label={`Edit alias ${alias.name}`}>
+                    <button className="bg-transparent border-none text-base cursor-pointer hover:scale-125 transition-transform duration-200 p-0.5" onClick={() => onEdit(alias)} title="Edit alias" aria-label={`Edit alias ${alias.name}`}>
                         ✏️
                     </button>
                     <button
-                        className="bg-transparent border-none text-base cursor-pointer hover:scale-125 transition-all duration-200 p-0.5"
+                        className="bg-transparent border-none text-base cursor-pointer hover:scale-125 transition-transform duration-200 p-0.5"
                         style={{ color: 'inherit' }}
                         onClick={() => onDelete(alias)}
                         title="Delete alias"
@@ -123,7 +123,7 @@ export const AliasListItem = React.memo(({
                     </button>
                     <div className="relative">
                         <button
-                            className="bg-transparent border-none text-sm cursor-pointer hover:scale-125 transition-all duration-200 p-0.5"
+                            className="bg-transparent border-none text-sm cursor-pointer hover:scale-125 transition-transform duration-200 p-0.5"
                             onClick={() => setShowGroupMenu(v => !v)}
                             title="Assign to groups"
                             aria-label={`Assign ${alias.name} to groups`}

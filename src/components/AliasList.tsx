@@ -112,7 +112,7 @@ export function AliasList({
                 <thead>
                     <tr className="border-b-2" style={{ borderColor: 'var(--color-border)' }}>
                         <th
-                            className="px-5 py-3 font-bold text-[11px] uppercase tracking-wider cursor-pointer select-none whitespace-nowrap transition-all duration-200 w-1/4"
+                            className="px-5 py-3 font-bold text-[11px] uppercase tracking-wider cursor-pointer select-none whitespace-nowrap transition-colors duration-200 w-1/4"
                             style={headerStyle('name')}
                             onClick={() => handleSort('name')}
                             onKeyDown={e => (e.key === 'Enter' || e.key === ' ') && handleSort('name')}
@@ -124,7 +124,7 @@ export function AliasList({
                             {sortIcon('name')}
                         </th>
                         <th
-                            className="px-5 py-3 font-bold text-[11px] uppercase tracking-wider cursor-pointer select-none whitespace-nowrap transition-all duration-200 text-center w-[90px]"
+                            className="px-5 py-3 font-bold text-[11px] uppercase tracking-wider cursor-pointer select-none whitespace-nowrap transition-colors duration-200 text-center w-[90px]"
                             style={headerStyle('rank')}
                             onClick={() => handleSort('rank')}
                             title="Sort by telemetry usage rate"
@@ -136,7 +136,7 @@ export function AliasList({
                             {sortIcon('rank')}
                         </th>
                         <th
-                            className="px-5 py-3 font-bold text-[11px] uppercase tracking-wider cursor-pointer select-none whitespace-nowrap transition-all duration-200"
+                            className="px-5 py-3 font-bold text-[11px] uppercase tracking-wider cursor-pointer select-none whitespace-nowrap transition-colors duration-200"
                             style={headerStyle('command')}
                             onClick={() => handleSort('command')}
                             onKeyDown={e => (e.key === 'Enter' || e.key === ' ') && handleSort('command')}
@@ -148,7 +148,7 @@ export function AliasList({
                             {sortIcon('command')}
                         </th>
                         <th
-                            className="px-5 py-3 font-bold text-[11px] uppercase tracking-wider cursor-pointer select-none whitespace-nowrap transition-all duration-200 w-[15%]"
+                            className="px-5 py-3 font-bold text-[11px] uppercase tracking-wider cursor-pointer select-none whitespace-nowrap transition-colors duration-200 w-[15%]"
                             style={headerStyle('scope')}
                             onClick={() => handleSort('scope')}
                             onKeyDown={e => (e.key === 'Enter' || e.key === ' ') && handleSort('scope')}
@@ -229,7 +229,7 @@ export function AliasList({
             {totalPages > 1 && (
                 <div className="px-6 py-3.5 border-t flex justify-between items-center" style={{ borderColor: 'var(--color-border)' }}>
                     <button
-                        className="px-3 py-1 text-sm font-bold bg-transparent border rounded cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed transition-all btn-press"
+                        className="px-3 py-1 text-sm font-bold bg-transparent border rounded cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed transition-colors btn-press"
                         style={{ color: 'var(--color-text-muted)', borderColor: 'var(--color-border)' }}
                         disabled={currentPage === 1}
                         onClick={() => setCurrentPage(p => Math.max(1, p - 1))}
@@ -243,7 +243,7 @@ export function AliasList({
                         {totalPages}
                     </span>
                     <button
-                        className="px-3 py-1 text-sm font-bold bg-transparent border rounded cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed transition-all btn-press"
+                        className="px-3 py-1 text-sm font-bold bg-transparent border rounded cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed transition-colors btn-press"
                         style={{ color: 'var(--color-text-muted)', borderColor: 'var(--color-border)' }}
                         disabled={currentPage === totalPages}
                         onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))}

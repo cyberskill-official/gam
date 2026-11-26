@@ -48,7 +48,7 @@ export function ThemePanel({
                                         return (
                                             <button
                                                 key={t.id}
-                                                className={`flex-1 rounded-lg border-2 cursor-pointer transition-all duration-150 overflow-hidden p-0 ${isActive
+                                                className={`flex-1 rounded-lg border-2 cursor-pointer transition-colors duration-150 overflow-hidden p-0 ${isActive
                                                     ? 'border-[var(--color-primary)] scale-[1.02]'
                                                     : 'border-transparent hover:border-[var(--color-border-strong)]'
                                                 }`}
