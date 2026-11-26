@@ -1,11 +1,14 @@
 {
     "schema": "dsaf-init-rules/1",
-    "strategyVersion": "0.7.0",
-    "repository": "dsaf-wt-gam",
+    "strategyVersion": "0.9.2",
+    "upstreamStrategy": "zintaen/auto-evolve-strategy v1.2.0",
+    "repository": "gam",
     "mode": "C",
     "surfaceMode": "operate",
     "loopMode": "focused",
     "killSwitchFile": ".dsaf/STOP",
+    "altKillSwitchFile": ".evolve/STOP",
+    "leasePattern": ".dsaf/lease.<n>",
     "circuitBreakerFile": ".dsaf/circuit-breaker.json",
     "budgets": {
         "maxFilesPerRound": 5,

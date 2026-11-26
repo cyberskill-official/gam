@@ -1,4 +1,4 @@
-# DSAF Strategy Feedback — dsaf-wt-gam
+# DSAF Strategy Feedback — gam
 
 Domain-stripped rule friction, false-positive edge cases, and precision refinements discovered during local evolution runs (Principle C8).
 

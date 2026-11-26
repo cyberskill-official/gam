@@ -1,0 +1,42 @@
+{
+    "personas": [
+        {
+            "name": "Keyboard-Driven macOS Developer (Tauri GUI)",
+            "axis": "Desktop Keyboard Workflow & Dialog Safety",
+            "basis": "Navigates alias tables, opens confirmation dialogs, and toggles system Light/Dark mode inside desktop window",
+            "device": "Desktop App (Tauri macOS)",
+            "viewport": "1280x800",
+            "network": "Offline-first",
+            "assistive": "Keyboard-only + Reduced Motion",
+            "goal": "Search, edit, and safely delete aliases with zero focus traps or unconfirmed destructive actions",
+            "expectations": [
+                "Visible focus outlines",
+                "Escape closes dialogs safely",
+                "System theme parity"
+            ],
+            "failureModes": [
+                "Focus lost after modal close",
+                "Cut-off narrow window panels"
+            ]
+        },
+        {
+            "name": "Large Alias Library Maintainer",
+            "axis": "High-Density Scannability & Bulk Import",
+            "basis": "Manages 100+ shell aliases and scans conflicts quickly across dense lists",
+            "device": "Desktop 1440x900",
+            "viewport": "1440x900",
+            "network": "Offline-first",
+            "assistive": "Standard",
+            "goal": "Filter duplicates reliably and inspect alias diffs without table jitter",
+            "expectations": [
+                "Fast search filtering",
+                "Clean alignment",
+                "Reversible edit confirmation"
+            ],
+            "failureModes": [
+                "Hardcoded modal hex breaking dark mode",
+                "Crushed action icon buttons"
+            ]
+        }
+    ]
+}

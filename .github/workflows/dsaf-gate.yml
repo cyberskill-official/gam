@@ -1,0 +1,27 @@
+name: DSAF Audit Gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: write
+  security-events: write
+
+jobs:
+  dsaf:
+    name: DSAF v0.9.2 Static & Persona Gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run DSAF Audit & SARIF Upload
+        # Verified Floor=0 baseline on v0.9.2.
+        uses: zintaen/dsaf@v0.9.2
+        with:
+          target: .
+          fail-on-floor: "true"
+          upload-sarif: "true"
+          comment-pr: "true"
+          dsaf-version: "0.9.2"

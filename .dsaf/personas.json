@@ -1,0 +1,353 @@
+{
+    "schema": "dsaf-personas/1",
+    "version": "0.9.2",
+    "generated": "2026-11-26T18:45:36.860Z",
+    "target": ".",
+    "repository": "gam",
+    "depth": "auto",
+    "uncapped": true,
+    "maxCap": null,
+    "signalsMatched": [
+        "signal:mode_c_drift",
+        "signal:operate_returning",
+        "signal:fault_resilience",
+        "signal:auth_boundary",
+        "signal:forms_autofill",
+        "signal:dense_tables"
+    ],
+    "customPersonaCount": 2,
+    "recommendedMode": "C",
+    "surfaceMode": "operate",
+    "t2MockRequired": false,
+    "personaCount": 13,
+    "personas": [
+        {
+            "id": "P01",
+            "source": "signal:baseline",
+            "name": "First-Time Visitor (Cold Arrival)",
+            "axis": "Onboarding & Information Architecture",
+            "basis": "Zero prior domain/repo familiarity; arrives on initial entry view",
+            "device": "Desktop 1440x900",
+            "viewport": "1440x900",
+            "network": "Normal Broadband",
+            "assistive": "Standard pointer & eye scan",
+            "goal": "Understand core value within 15s and complete first meaningful action",
+            "expectations": [
+                "Clear visual hierarchy",
+                "Self-explanatory labels",
+                "Safe undoable first action"
+            ],
+            "failureModes": [
+                "Industry jargon in headings",
+                "Hidden primary CTA below oversized chrome",
+                "Dead-end empty states"
+            ]
+        },
+        {
+            "id": "P02",
+            "source": "signal:baseline",
+            "name": "Keyboard-Only Power User",
+            "axis": "Keyboard Navigation & Focus Discipline",
+            "basis": "Operates exclusively with Tab / Shift+Tab / Enter / Space / Escape / Arrows",
+            "device": "Desktop (react, react-dom, tailwindcss)",
+            "viewport": "1280x800",
+            "network": "Fast",
+            "assistive": "No mouse; relies on visible :focus-visible ring & skip links",
+            "goal": "Navigate, open dialogs/menus, submit forms, and escape overlays without trapping focus",
+            "expectations": [
+                "Logical DOM tab order",
+                "Visible >= 2px focus indicator",
+                "Consistent Escape dismissal"
+            ],
+            "failureModes": [
+                "outline: none without focus-visible",
+                "Focus trapped or lost on dialog close",
+                "Unclickable clickable <div>"
+            ]
+        },
+        {
+            "id": "P03",
+            "source": "signal:baseline",
+            "name": "Mobile Commuter (390px One-Handed + 3G)",
+            "axis": "Responsive Layout & Touch Ergonomics",
+            "basis": "Thumb-zone navigation on constrained smartphone width & high latency",
+            "device": "Mobile 390x844 (Touch)",
+            "viewport": "390x844",
+            "network": "Slow 3G (400ms RTT)",
+            "assistive": "Touchscreen tap >= 44px",
+            "goal": "Scan summary cards, switch tabs, and submit without pinching or horizontal scroll",
+            "expectations": [
+                "Header under 32% viewport",
+                "Touch targets >= 44px",
+                "No horizontal overflow or truncated pills"
+            ],
+            "failureModes": [
+                "Multi-row bloated mobile header",
+                "Sub-44px icon controls",
+                "Tables clipped on right edge"
+            ]
+        },
+        {
+            "id": "P04",
+            "source": "signal:baseline",
+            "name": "Low-Vision & Reduced-Motion Reader",
+            "axis": "Contrast, Zoom 200% & Motion Sensitivity",
+            "basis": "System Dark Mode + prefers-reduced-motion + browser 200% zoom",
+            "device": "Desktop 720p Effective Zoom",
+            "viewport": "720x900",
+            "network": "Normal",
+            "assistive": "High contrast needs (APCA Lc >= 65) + Reduced Motion",
+            "goal": "Read primary and secondary copy comfortably with zero strobe or zoom clipping",
+            "expectations": [
+                "WCAG 2.2 AA & APCA contrast",
+                "Zero text clipped on zoom",
+                "Non-essential motion disabled"
+            ],
+            "failureModes": [
+                "Muted grey failing dark mode contrast",
+                "Low-contrast button borders (<3:1)",
+                "Fixed sticky headers covering zoomed headings"
+            ]
+        },
+        {
+            "id": "P05",
+            "source": "signal:baseline",
+            "name": "International / Heavy-Data Stress User",
+            "axis": "Localization Diacritics & Scale Resilience",
+            "basis": "Tests >60-char identifiers, stacked Vietnamese/CJK diacritics, and large counts",
+            "device": "Desktop / Tablet Split",
+            "viewport": "768x1024",
+            "network": "Normal",
+            "assistive": "Standard",
+            "goal": "Review long names, dense tables, and multi-line labels with zero overlap or truncation bugs",
+            "expectations": [
+                "Top diacritics (Ổ, Ẫ) unclipped",
+                "Readable tabular numbers",
+                "Graceful word wrapping"
+            ],
+            "failureModes": [
+                "Crushed pill badges wrapping into narrow ovals",
+                "Fixed-height containers clipping accents",
+                "Unbounded table cell overflow"
+            ]
+        },
+        {
+            "id": "P06",
+            "source": "signal:mode_c_drift",
+            "name": "DS Conformance & Drift Reviewer",
+            "axis": "Design System Conformance & Override Discipline",
+            "basis": "Detects N-of-1 custom buttons, raw hex literals, and !important drift against DS packages",
+            "device": "Desktop + DevTools",
+            "viewport": "1440x900",
+            "network": "Normal",
+            "assistive": "Standard",
+            "goal": "Replace ad-hoc styles with semantic DS tokens and canonical primitives",
+            "expectations": [
+                "High token compliance",
+                "Low N-of-1 variant sprawl",
+                "Zero brittle CSS overrides"
+            ],
+            "failureModes": [
+                "Hardcoded hex overrides breaking dark mode",
+                "Inconsistent button radii/heights",
+                "Shadowed focus styles"
+            ]
+        },
+        {
+            "id": "P07",
+            "source": "signal:operate_returning",
+            "name": "Frequent Returning Operator",
+            "axis": "Repeat Workflow Speed & State Retention",
+            "basis": "Performs high-frequency create/filter/update loops daily",
+            "device": "Desktop 1440x900",
+            "viewport": "1440x900",
+            "network": "Normal",
+            "assistive": "Keyboard shortcuts + mouse",
+            "goal": "Filter records, inspect status deltas, and apply safe updates with minimal clicks",
+            "expectations": [
+                "Predictable shortcuts",
+                "Clear diff feedback",
+                "Zero destructive surprise"
+            ],
+            "failureModes": [
+                "Silent state resets",
+                "Unrecoverable accidental submits",
+                "Missing loading/disabled guard"
+            ]
+        },
+        {
+            "id": "P08",
+            "source": "signal:fault_resilience",
+            "name": "Spotty-Network & Fault Recovery User",
+            "axis": "Error Tolerance & T2-Mock Resilience",
+            "basis": "Encounters 401/422 validation errors, timeouts, or offline drops mid-form",
+            "device": "Mobile 390x844",
+            "viewport": "390x844",
+            "network": "Intermittent Offline / 500s",
+            "assistive": "Touchscreen",
+            "goal": "Understand why an action failed and retry without re-typing everything",
+            "expectations": [
+                "Inline field validation with min-height: 1lh",
+                "Retained draft inputs",
+                "Explicit retry path"
+            ],
+            "failureModes": [
+                "Generic toast without guidance",
+                "Layout shift on validation text",
+                "Silently dropped mutations"
+            ]
+        },
+        {
+            "id": "P09",
+            "source": "signal:auth_boundary",
+            "name": "Permission-Constrained / Guest Reviewer",
+            "axis": "Auth Boundary & Read-Only Safety",
+            "basis": "Visits protected routes or triggers actions without admin privileges",
+            "device": "Desktop 1280x800",
+            "viewport": "1280x800",
+            "network": "Normal",
+            "assistive": "Standard",
+            "goal": "Safely explore read-only views and receive clear guidance where elevation is needed",
+            "expectations": [
+                "Clear read-only indicators",
+                "Clean auth redirects",
+                "Zero misleading editable affordances"
+            ],
+            "failureModes": [
+                "Confusing 403 crashes",
+                "Ambiguous disabled buttons with no reason"
+            ]
+        },
+        {
+            "id": "P10",
+            "source": "signal:forms_autofill",
+            "name": "Form-Error & Browser Autofill User",
+            "axis": "Form Validation, Labels & Autofill Ergonomics",
+            "basis": "Fills multi-field flows using password managers, browser autofill, or mobile keyboards",
+            "device": "Mobile 390x844 / Desktop",
+            "viewport": "390x844",
+            "network": "Normal",
+            "assistive": "Browser Autofill + Virtual Keyboard",
+            "goal": "Complete inputs swiftly using correct semantic types and recover cleanly from invalid fields",
+            "expectations": [
+                "Proper autocomplete & inputmode attributes",
+                "Reserved inline error slot",
+                "Summary focuses first invalid control"
+            ],
+            "failureModes": [
+                "Button shifts down when error appears",
+                "Blocked paste/autofill",
+                "Ambiguous optional vs required markers"
+            ]
+        },
+        {
+            "id": "P11",
+            "source": "signal:dense_tables",
+            "name": "Dense-Data Table & Filter Analyst",
+            "axis": "Dense Information Scannability & Narrow-Container Adaptation",
+            "basis": "Inspects multi-column comparison tables, metrics, and code blocks across wide and narrow containers",
+            "device": "Desktop Split & Mobile",
+            "viewport": "768x1024",
+            "network": "Normal",
+            "assistive": "Standard",
+            "goal": "Compare columns side-by-side cleanly without clipped horizontal edges on narrow panes",
+            "expectations": [
+                "Tabular numerals aligned",
+                "Clean mobile card fallback or scroll hint",
+                "Readable header hierarchy"
+            ],
+            "failureModes": [
+                "Table clipped behind overflow: hidden",
+                "Columns compressed into single-letter wraps",
+                "Sticky header obscuring first rows"
+            ]
+        },
+        {
+            "id": "P12",
+            "source": "custom",
+            "axis": "Desktop Keyboard Workflow & Dialog Safety",
+            "basis": "Navigates alias tables, opens confirmation dialogs, and toggles system Light/Dark mode inside desktop window",
+            "device": "Desktop App (Tauri macOS)",
+            "viewport": "1280x800",
+            "network": "Offline-first",
+            "assistive": "Keyboard-only + Reduced Motion",
+            "goal": "Search, edit, and safely delete aliases with zero focus traps or unconfirmed destructive actions",
+            "expectations": [
+                "Visible focus outlines",
+                "Escape closes dialogs safely",
+                "System theme parity"
+            ],
+            "failureModes": [
+                "Focus lost after modal close",
+                "Cut-off narrow window panels"
+            ],
+            "name": "Keyboard-Driven macOS Developer (Tauri GUI)"
+        },
+        {
+            "id": "P13",
+            "source": "custom",
+            "axis": "High-Density Scannability & Bulk Import",
+            "basis": "Manages 100+ shell aliases and scans conflicts quickly across dense lists",
+            "device": "Desktop 1440x900",
+            "viewport": "1440x900",
+            "network": "Offline-first",
+            "assistive": "Standard",
+            "goal": "Filter duplicates reliably and inspect alias diffs without table jitter",
+            "expectations": [
+                "Fast search filtering",
+                "Clean alignment",
+                "Reversible edit confirmation"
+            ],
+            "failureModes": [
+                "Hardcoded modal hex breaking dark mode",
+                "Crushed action icon buttons"
+            ],
+            "name": "Large Alias Library Maintainer"
+        }
+    ],
+    "seededJourneys": [
+        "First-60s orientation & primary CTA clarity",
+        "Keyboard-only traversal & focus-visible verification",
+        "Mobile 390px header, pill, and table resilience",
+        "Light / Dark theme parity & reduced-motion check"
+    ],
+    "cognitiveWalkthroughQuestions": [
+        "Does the persona know what to do next from visible cues alone?",
+        "Can they notice and reach the primary control without source knowledge?",
+        "Can they predict what the control does before activating it?",
+        "After interacting, does immediate feedback match their expectation?",
+        "If an error, delay, or empty state happens, can they recover safely?"
+    ],
+    "syntheticEdgeDatasets": [
+        {
+            "id": "empty_0",
+            "label": "Zero items / first-run empty state",
+            "verify": "Actionable guidance, zero broken chart/table frame"
+        },
+        {
+            "id": "minimal_1",
+            "label": "Single item baseline",
+            "verify": "Balanced spacing, no singular/plural grammar glitch"
+        },
+        {
+            "id": "heavy_100_plus",
+            "label": "100+ items / paginated dense load",
+            "verify": "Filter, sort, virtualize/paginate without UI freeze"
+        },
+        {
+            "id": "diacritics_long_strings",
+            "label": ">60-char tokens & stacked diacritics (e.g. Ổ, Ẫ)",
+            "verify": "No clipped line-height accents, ellipsis or wrap cleanly"
+        },
+        {
+            "id": "fault_injection_422_500_offline",
+            "label": "3s slow network, 401/422/500 & offline faults",
+            "verify": "Preserves unsaved input, clear recovery action"
+        }
+    ],
+    "epistemicRules": {
+        "simulatedTagRequired": true,
+        "noSourceLeakage": true,
+        "conditionalFraming": true
+    }
+}
