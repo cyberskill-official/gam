@@ -92,7 +92,7 @@ export function ThemeSettingsModal({
                         ⚙ Theme Settings
                     </h2>
                     <button
-                        className="bg-transparent border-none text-lg w-7 h-7 flex items-center justify-center cursor-pointer transition-all duration-200 hover:scale-125 hover:rotate-90"
+                        className="bg-transparent border-none text-lg w-7 h-7 flex items-center justify-center cursor-pointer transition-transform duration-200 hover:scale-125 hover:rotate-90"
                         style={{ color: 'var(--color-text-muted)' }}
                         onClick={onClose}
                         aria-label="Close"
@@ -111,7 +111,7 @@ export function ThemeSettingsModal({
                             return (
                                 <button
                                     key={t.id}
-                                    className="text-left border-2 rounded-xl p-0 overflow-hidden cursor-pointer transition-all duration-200 hover:-translate-y-1 btn-press group"
+                                    className="text-left border-2 rounded-xl p-0 overflow-hidden cursor-pointer transition-transform duration-200 hover:-translate-y-1 btn-press group"
                                     style={{
                                         backgroundColor: 'var(--color-surface)',
                                         borderColor: isActive ? 'var(--color-primary)' : 'var(--color-border)',

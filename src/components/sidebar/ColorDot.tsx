@@ -106,7 +106,7 @@ export function ColorDot({ color, onChange }: { color: string; onChange: (c: str
                             onBlur={applyHex}
                             placeholder="#ff9900"
                             maxLength={7}
-                            className="flex-1 text-xs font-mono px-1.5 py-0.5 rounded border bg-transparent outline-none"
+                            className="flex-1 text-xs font-mono px-1.5 py-0.5 rounded border bg-transparent outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-focus)]"
                             style={{
                                 color: 'var(--color-text)',
                                 borderColor: 'var(--color-border)',

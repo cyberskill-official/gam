@@ -42,7 +42,7 @@ export function UpdateModal({
             onClick={downloading ? undefined : onDismiss}
         >
             <div
-                className={`w-[90%] max-w-[440px] flex flex-col overflow-hidden rounded-xl border theme-card transition-all duration-300 ${entered ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}
+                className={`w-[90%] max-w-[440px] flex flex-col overflow-hidden rounded-xl border theme-card transition duration-300 ${entered ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}
                 style={{
                     backgroundColor: 'var(--color-surface-raised)',
                     borderColor: 'var(--color-border)',
@@ -57,7 +57,7 @@ export function UpdateModal({
                     </h2>
                     {!downloading && (
                         <button
-                            className="bg-transparent border-none text-lg w-7 h-7 flex items-center justify-center cursor-pointer hover:scale-125 hover:rotate-90 transition-all duration-200"
+                            className="bg-transparent border-none text-lg w-7 h-7 flex items-center justify-center cursor-pointer hover:scale-125 hover:rotate-90 transition-transform duration-200"
                             style={{ color: 'var(--color-text-muted)' }}
                             onClick={onDismiss}
                         >
@@ -112,9 +112,9 @@ export function UpdateModal({
                                 style={{ backgroundColor: 'var(--color-surface)' }}
                             >
                                 <div
-                                    className="h-full rounded-full transition-all duration-300 ease-out"
+                                    className="h-full w-full origin-left rounded-full transition-transform duration-300 ease-out"
                                     style={{
-                                        width: `${downloadProgress}%`,
+                                        transform: `scaleX(${Math.max(0, Math.min(100, downloadProgress)) / 100})`,
                                         background: 'var(--theme-gradient, var(--color-primary))',
                                     }}
                                 />
@@ -143,7 +143,7 @@ export function UpdateModal({
                 <div className="flex justify-end gap-2.5 px-5 py-3 border-t" style={{ borderColor: 'var(--color-border)' }}>
                     {!downloading && (
                         <button
-                            className="px-4 py-1.5 text-sm font-bold bg-transparent border rounded transition-all cursor-pointer btn-press"
+                            className="px-4 py-1.5 text-sm font-bold bg-transparent border rounded transition-colors cursor-pointer btn-press"
                             style={{ color: 'var(--color-text-muted)', borderColor: 'var(--color-border)' }}
                             onClick={onDismiss}
                         >
@@ -151,7 +151,7 @@ export function UpdateModal({
                         </button>
                     )}
                     <button
-                        className="px-4 py-1.5 text-sm font-bold text-white border rounded transition-all cursor-pointer btn-press"
+                        className="px-4 py-1.5 text-sm font-bold text-white border rounded transition-colors cursor-pointer btn-press"
                         style={{
                             backgroundColor: 'var(--color-primary)',
                             borderColor: 'var(--color-primary)',

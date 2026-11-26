@@ -75,7 +75,7 @@ export function GroupSidebar({
                     {editingId === group.id
                         ? (
                                 <input
-                                    className="flex-1 text-sm px-3 py-1 bg-transparent border rounded-md outline-none"
+                                    className="flex-1 text-sm px-3 py-1 bg-transparent border rounded-md outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-focus)]"
                                     style={{ borderColor: 'var(--color-border)', color: 'var(--color-text)' }}
                                     value={editName}
                                     onChange={e => setEditName(e.target.value)}
@@ -148,7 +148,7 @@ export function GroupSidebar({
                                 className="w-6 h-6 p-0 border-none bg-transparent cursor-pointer"
                             />
                             <input
-                                className="flex-1 text-sm px-2 py-1 bg-transparent border rounded-md outline-none"
+                                className="flex-1 text-sm px-2 py-1 bg-transparent border rounded-md outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-focus)]"
                                 style={{ borderColor: 'var(--color-border)', color: 'var(--color-text)' }}
                                 placeholder="Group name"
                                 value={newName}

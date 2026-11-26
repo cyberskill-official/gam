@@ -23,7 +23,7 @@ export function SuggestionChips({ suggestions, onSelect }: I_SuggestionChipsProp
                     <button
                         key={`${s.alias}-${i}`}
                         type="button"
-                        className="border px-2 py-0.5 rounded cursor-pointer transition-all duration-200 hover:-translate-y-0.5 hover:scale-105 font-bold btn-press"
+                        className="border px-2 py-0.5 rounded cursor-pointer transition-transform duration-200 hover:-translate-y-0.5 hover:scale-105 font-bold btn-press"
                         style={{
                             backgroundColor: 'var(--color-badge-global-bg)',
                             borderColor: 'var(--color-badge-global-border)',

@@ -35,7 +35,7 @@ export class ErrorBoundary extends React.Component<I_ErrorBoundaryProps, I_Error
                             <p className="font-mono text-sm m-0 error-boundary-message">{this.state.error?.message}</p>
                         </div>
                         <button
-                            className="px-5 py-1.5 font-bold bg-transparent border rounded cursor-pointer transition-all hover:-translate-y-0.5 error-boundary-btn"
+                            className="px-5 py-1.5 font-bold bg-transparent border rounded cursor-pointer transition-transform hover:-translate-y-0.5 error-boundary-btn"
                             onClick={this.handleReset}
                         >
                             Try Again

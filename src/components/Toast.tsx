@@ -52,13 +52,13 @@ export function ToastContainer({ toasts, onDismiss }: I_ToastContainerProps) {
                 return (
                     <div
                         key={toast.id}
-                        className={`toast-accent ${ACCENT_CLASS[toast.type]} flex flex-col pointer-events-auto transition-all duration-300 min-w-[200px] max-w-[360px] animate-bounce-in rounded-lg border ${toast.exiting ? 'opacity-0 scale-95 translate-y-3 pointer-events-none' : ''}`}
+                        className={`toast-accent ${ACCENT_CLASS[toast.type]} flex flex-col pointer-events-auto transition duration-300 min-w-[200px] max-w-[360px] animate-bounce-in rounded-lg border ${toast.exiting ? 'opacity-0 scale-95 translate-y-3 pointer-events-none' : ''}`}
                         style={{ backgroundColor: s.bg, borderColor: s.border, color: s.text }}
                     >
                         <div className="flex items-center gap-2.5 px-4 py-2.5 pl-5">
                             <span className="text-lg shrink-0 font-bold">{ICONS[toast.type]}</span>
                             <span className="flex-1 text-sm font-bold">{toast.message}</span>
-                            <button className="bg-transparent border-none opacity-50 text-sm cursor-pointer px-0.5 hover:opacity-100 hover:scale-110 transition-all" onClick={() => onDismiss(toast.id)}>✕</button>
+                            <button className="bg-transparent border-none opacity-50 text-sm cursor-pointer px-0.5 hover:opacity-100 hover:scale-110 transition-transform" onClick={() => onDismiss(toast.id)}>✕</button>
                         </div>
                         <div className="h-[2px] w-full px-1 pb-1">
                             <div

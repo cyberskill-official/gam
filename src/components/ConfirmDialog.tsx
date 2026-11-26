@@ -86,7 +86,7 @@ export function ConfirmDialog({
                         {title}
                     </h2>
                     <button
-                        className="bg-transparent border-none text-lg w-7 h-7 flex items-center justify-center cursor-pointer hover:scale-125 hover:rotate-90 transition-all duration-200"
+                        className="bg-transparent border-none text-lg w-7 h-7 flex items-center justify-center cursor-pointer hover:scale-125 hover:rotate-90 transition-transform duration-200"
                         style={{ color: 'var(--color-text-muted)' }}
                         onClick={onCancel}
                     >
@@ -109,14 +109,14 @@ export function ConfirmDialog({
                 <div className="flex justify-end gap-2.5 px-5 py-3 border-t" style={{ borderColor: 'var(--color-border)' }}>
                     <button
                         ref={cancelRef}
-                        className="px-4 py-1.5 text-sm font-bold bg-transparent border rounded transition-all cursor-pointer btn-press"
+                        className="px-4 py-1.5 text-sm font-bold bg-transparent border rounded transition-colors cursor-pointer btn-press"
                         style={{ color: 'var(--color-text-muted)', borderColor: 'var(--color-border)' }}
                         onClick={onCancel}
                     >
                         Cancel
                     </button>
                     <button
-                        className="px-4 py-1.5 text-sm font-bold text-white border rounded transition-all cursor-pointer btn-press"
+                        className="px-4 py-1.5 text-sm font-bold text-white border rounded transition-colors cursor-pointer btn-press"
                         style={{
                             backgroundColor: confirmDanger ? 'var(--color-danger)' : 'var(--color-primary)',
                             borderColor: confirmDanger ? 'var(--color-danger)' : 'var(--color-primary)',

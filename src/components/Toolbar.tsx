@@ -32,7 +32,7 @@ export function Toolbar({
                         return (
                             <button
                                 key={s}
-                                className={`px-4 py-1.5 text-sm font-bold whitespace-nowrap transition-all duration-200 rounded-md cursor-pointer border theme-scope-tab ${isActive
+                                className={`px-4 py-1.5 text-sm font-bold whitespace-nowrap transition-colors duration-200 rounded-md cursor-pointer border theme-scope-tab ${isActive
                                     ? 'border-[var(--color-border)]'
                                     : 'bg-transparent border-transparent hover:bg-[var(--color-surface-hover)]'
                                 }`}

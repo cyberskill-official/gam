@@ -60,7 +60,7 @@ export function SettingsDropdown({
     };
 
     const btnClass = (active: boolean) =>
-        `group/tip flex items-center justify-center h-6 px-1.5 bg-transparent border border-transparent cursor-pointer text-[11px] transition-all duration-200 rounded-md ${active
+        `group/tip flex items-center justify-center h-6 px-1.5 bg-transparent border border-transparent cursor-pointer text-[11px] transition-colors duration-200 rounded-md ${active
             ? 'text-[var(--color-text)] bg-[var(--color-surface-hover)] border-[var(--color-border)]'
             : 'text-[var(--color-text-muted)] hover:text-[var(--color-text)] hover:bg-[var(--color-surface-hover)]'
         }`;

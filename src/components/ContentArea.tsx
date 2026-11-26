@@ -89,7 +89,7 @@ export function ContentArea({
                     <span className="font-bold text-lg">✗</span>
                     <span className="text-sm font-bold flex-1">{error}</span>
                     <button
-                        className="error-banner-btn px-3 py-1 text-xs font-bold rounded border cursor-pointer transition-all duration-200 hover:opacity-80 btn-press"
+                        className="error-banner-btn px-3 py-1 text-xs font-bold rounded border cursor-pointer transition-opacity duration-200 hover:opacity-80 btn-press"
                         onClick={fetchAliases}
                     >
                         Retry

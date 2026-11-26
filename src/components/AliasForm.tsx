@@ -175,7 +175,7 @@ export function AliasForm({
                             : 'New Alias'}
                     </h2>
                     <button
-                        className="bg-transparent border-none text-lg w-7 h-7 flex items-center justify-center cursor-pointer transition-all duration-200 hover:scale-125 hover:rotate-90"
+                        className="bg-transparent border-none text-lg w-7 h-7 flex items-center justify-center cursor-pointer transition-transform duration-200 hover:scale-125 hover:rotate-90"
                         style={{ color: 'var(--color-text-muted)' }}
                         onClick={onClose}
                         aria-label="Close dialog"
@@ -198,7 +198,7 @@ export function AliasForm({
                         {/* Browse Library Button */}
                         <button
                             type="button"
-                            className="w-full flex items-center justify-center gap-2 py-2 px-4 text-sm font-bold border border-dashed rounded transition-all duration-200 cursor-pointer btn-press"
+                            className="w-full flex items-center justify-center gap-2 py-2 px-4 text-sm font-bold border border-dashed rounded transition-colors duration-200 cursor-pointer btn-press"
                             style={{ color: 'var(--color-badge-global-text)', backgroundColor: 'var(--color-badge-global-bg)', borderColor: 'var(--color-badge-global-border)' }}
                             onClick={() => setShowLibrary(true)}
                         >
@@ -235,7 +235,7 @@ export function AliasForm({
                     <div className="flex justify-end gap-3 px-6 py-4 border-t" style={{ borderColor: 'var(--color-border)' }}>
                         <button
                             type="button"
-                            className="px-5 py-2 text-sm font-bold bg-transparent border rounded transition-all cursor-pointer btn-press"
+                            className="px-5 py-2 text-sm font-bold bg-transparent border rounded transition-colors cursor-pointer btn-press"
                             style={{ color: 'var(--color-text-muted)', borderColor: 'var(--color-border)' }}
                             onClick={onClose}
                         >
@@ -243,7 +243,7 @@ export function AliasForm({
                         </button>
                         <button
                             type="submit"
-                            className="px-5 py-2 text-sm font-bold text-white border-none rounded transition-all cursor-pointer btn-press disabled:opacity-40 disabled:cursor-not-allowed"
+                            className="px-5 py-2 text-sm font-bold text-white border-none rounded transition-colors cursor-pointer btn-press disabled:opacity-40 disabled:cursor-not-allowed"
                             style={{ backgroundColor: 'var(--color-primary)' }}
                             disabled={saving}
                         >

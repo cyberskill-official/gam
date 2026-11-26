@@ -149,7 +149,10 @@
     border-color: var(--color-accent);
     transform: translateY(-2px);
     box-shadow: 0 4px 18px rgba(90, 72, 48, 0.12);
-    transition: all 0.25s ease;
+    transition:
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
 }
 
 /* ── Earthy gradient button ─── */

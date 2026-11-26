@@ -52,7 +52,7 @@ export function AliasLibraryPicker({ onSelect, onClose }: I_AliasLibraryPickerPr
                         <span className="text-xs font-normal ml-1" style={{ color: 'var(--color-text-muted)' }}>from GitAlias</span>
                     </h2>
                     <button
-                        className="bg-transparent border-none text-lg w-7 h-7 flex items-center justify-center cursor-pointer transition-all duration-200 hover:scale-125 hover:rotate-90"
+                        className="bg-transparent border-none text-lg w-7 h-7 flex items-center justify-center cursor-pointer transition-transform duration-200 hover:scale-125 hover:rotate-90"
                         style={{ color: 'var(--color-text-muted)' }}
                         onClick={onClose}
                         aria-label="Close library"
@@ -67,7 +67,7 @@ export function AliasLibraryPicker({ onSelect, onClose }: I_AliasLibraryPickerPr
                         <span className="absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" style={{ color: 'var(--color-text-muted)' }}>🔍</span>
                         <input
                             type="text"
-                            className="w-full border-2 rounded py-2 pl-9 pr-3 text-sm transition-all duration-200 focus-glow focus:outline-none"
+                            className="w-full border-2 rounded py-2 pl-9 pr-3 text-sm transition-colors duration-200 focus-glow focus:outline-none"
                             style={{ backgroundColor: 'var(--color-surface)', borderColor: 'var(--color-border)', color: 'var(--color-text)' }}
                             placeholder="Search aliases by name, command, or description…"
                             value={search}
@@ -87,7 +87,7 @@ export function AliasLibraryPicker({ onSelect, onClose }: I_AliasLibraryPickerPr
                         <button
                             key={cat}
                             type="button"
-                            className="px-2 py-0.5 text-xs font-bold rounded cursor-pointer transition-all duration-200 border btn-press"
+                            className="px-2 py-0.5 text-xs font-bold rounded cursor-pointer transition-colors duration-200 border btn-press"
                             style={{
                                 backgroundColor: activeCategory === cat ? 'var(--color-primary-muted)' : 'var(--color-surface)',
                                 borderColor: activeCategory === cat ? 'var(--color-primary)' : 'var(--color-border)',
@@ -129,7 +129,7 @@ export function AliasLibraryPicker({ onSelect, onClose }: I_AliasLibraryPickerPr
                                         <button
                                             key={`${alias.name}-${i}`}
                                             type="button"
-                                            className="w-full text-left border rounded p-3 cursor-pointer transition-all duration-200 hover:-translate-y-0.5 group btn-press"
+                                            className="w-full text-left border rounded p-3 cursor-pointer transition duration-200 hover:-translate-y-0.5 group btn-press"
                                             style={{
                                                 backgroundColor: 'var(--color-surface)',
                                                 borderColor: 'var(--color-border)',
@@ -175,7 +175,7 @@ export function AliasLibraryPicker({ onSelect, onClose }: I_AliasLibraryPickerPr
                     </span>
                     <button
                         type="button"
-                        className="px-4 py-1.5 text-sm font-bold bg-transparent border rounded transition-all cursor-pointer btn-press"
+                        className="px-4 py-1.5 text-sm font-bold bg-transparent border rounded transition-colors cursor-pointer btn-press"
                         style={{ color: 'var(--color-text-muted)', borderColor: 'var(--color-border)' }}
                         onClick={onClose}
                     >

@@ -1,0 +1,39 @@
+{
+    "schema": "dsaf-init-rules/1",
+    "strategyVersion": "0.7.0",
+    "repository": "dsaf-wt-gam",
+    "mode": "C",
+    "surfaceMode": "operate",
+    "loopMode": "focused",
+    "killSwitchFile": ".dsaf/STOP",
+    "circuitBreakerFile": ".dsaf/circuit-breaker.json",
+    "budgets": {
+        "maxFilesPerRound": 5,
+        "maxConsecutiveFailures": 2,
+        "allowWaiverFloor": false
+    },
+    "gates": {
+        "floorMax": 0,
+        "apcaBodyMin": 60,
+        "apcaLargeMin": 45,
+        "minTapTargetPx": 44,
+        "allowHardcodedColors": false
+    },
+    "protectedFiles": [
+        ".dsaf/STRATEGY.md",
+        ".dsaf/rules.json",
+        ".dsaf-guardrails/**",
+        "src/styles/theme-components.css",
+        "src/styles/theme.css",
+        "src/styles/themes/baroque.css",
+        "src/styles/themes/cottagecore.css",
+        "src/styles/themes/cybercore.css",
+        "src/styles/themes/filigree.css",
+        "src/styles/themes/glassmorphism.css",
+        "src/styles/themes/gothic.css"
+    ],
+    "integrations": {
+        "guardrails": false,
+        "hooks": []
+    }
+}
