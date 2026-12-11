@@ -22,7 +22,7 @@
         "desktop"
     ],
     "engines": {
-        "node": ">=24 <25"
+        "node": ">=26 <27"
     },
     "scripts": {
         "ai:setup": "cyberskill ai:setup",
