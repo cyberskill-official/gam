@@ -7,6 +7,10 @@ on:
 
 permissions: {}
 
+concurrency:
+  group: ci-check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   check:
     name: 🧪 Check (${{ matrix.os }})
